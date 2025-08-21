@@ -1,0 +1,74 @@
+{
+  "name": "taiwan-climate-heat-dashboard",
+  "version": "1.0.0",
+  "description": "An interactive web dashboard visualizing Taiwan's future high temperature patterns and heat risk under climate change scenarios",
+  "keywords": [
+    "climate-change",
+    "heat-risk",
+    "taiwan",
+    "shiny",
+    "r",
+    "visualization",
+    "dashboard",
+    "leaflet",
+    "plotly"
+  ],
+  "author": {
+    "name": "Miao Chien",
+    "url": "https://github.com/MiaoChien0204"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MiaoChien0204/taiwan-climate-heat-dashboard.git"
+  },
+  "homepage": "https://miaochien.shinyapps.io/ccdashboard-housekeeper/",
+  "license": "MIT",
+  "engines": {
+    "r": ">=4.0.0"
+  },
+  "dependencies": {
+    "shiny": ">=1.7.0",
+    "shinycssloaders": ">=1.0.0",
+    "shinyWidgets": ">=0.7.0",
+    "leaflet": ">=2.1.0",
+    "plotly": ">=4.10.0",
+    "magrittr": ">=2.0.0",
+    "dplyr": ">=1.0.0",
+    "tidyr": ">=1.2.0",
+    "raster": ">=3.5.0",
+    "sf": ">=1.0.0",
+    "sp": ">=1.4.0"
+  },
+  "scripts": {
+    "start": "R -e 'shiny::runApp()'",
+    "deploy": "R -e 'rsconnect::deployApp()'"
+  },
+  "data_sources": {
+    "tccip": "Taiwan Climate Change Projection Information and Adaptation Knowledge Platform",
+    "climate_model": "GFDL-CM3",
+    "scenario": "RCP8.5",
+    "spatial_data": "Taiwan Government Open Data Platform"
+  },
+  "features": [
+    "Interactive heat risk mapping",
+    "Timeline analysis (1980-2100)",
+    "Multi-city comparison",
+    "Responsive design",
+    "Real-time animation",
+    "Dual visualization modes"
+  ],
+  "cities_covered": [
+    "Taipei-New Taipei Metropolitan Area",
+    "Taoyuan City",
+    "Taichung City", 
+    "Tainan City",
+    "Kaohsiung City"
+  ],
+  "technical_specifications": {
+    "heat_threshold": "36°C daily maximum temperature",
+    "temporal_coverage": "1980-2100",
+    "spatial_resolution": "~25km grid",
+    "data_format": "RDS (R Data Serialization)",
+    "deployment_platform": "Shinyapps.io"
+  }
+}
